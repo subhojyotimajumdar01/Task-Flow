@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="priority_array">
+        <item>Priority: Normal</item>
+        <item>Priority: High</item>
+        <item>Priority: Low</item>
+    </string-array>
+    <string-array name="category_array">
+        <item>Category: General</item>
+        <item>Category: Work</item>
+        <item>Category: Study</item>
+        <item>Category: Personal</item>
+    </string-array>
+    <string-array name="filter_array">
+        <item>Filter: All</item>
+        <item>Filter: Todo</item>
+        <item>Filter: Done</item>
+    </string-array>
+    <string-array name="sort_array">
+        <item>Sort: Newest</item>
+        <item>Sort: Oldest</item>
+        <item>Sort: A-Z</item>
+    </string-array>
+</resources>

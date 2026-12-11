@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0F172A"
+    android:padding="24dp"
+    android:gravity="center">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TaskFlow AI"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Manage tasks smartly with AI"
+        android:textSize="15sp"
+        android:textColor="#94A3B8"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="32dp" />
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Email"
+        android:textColorHint="#94A3B8"
+        android:textColor="#FFFFFF"
+        android:background="#1E293B"
+        android:padding="14dp"
+        android:inputType="textEmailAddress" />
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Password"
+        android:textColorHint="#94A3B8"
+        android:textColor="#FFFFFF"
+        android:background="#1E293B"
+        android:padding="14dp"
+        android:inputType="textPassword"
+        android:layout_marginTop="16dp" />
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="LOGIN"
+        android:textStyle="bold"
+        android:backgroundTint="#22C55E"
+        android:layout_marginTop="24dp" />
+</LinearLayout>

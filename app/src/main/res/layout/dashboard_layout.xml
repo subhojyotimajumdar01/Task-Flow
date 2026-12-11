@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F2F3F7"
+    android:padding="16dp">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="My Tasks"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#111111" />
+
+        <TextView
+            android:id="@+id/tvStreak"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔥 Streak: 0"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FF6D00"
+            android:background="#FFE0B2"
+            android:padding="8dp" />
+    </LinearLayout>
+
+    <!-- PROGRESS + 3D BARS -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"
+        android:elevation="6dp">
+
+        <TextView
+            android:id="@+id/tvProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Progress: 0%  •  0 Done / 0 Total"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#333333" />
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="18dp"
+            android:layout_marginTop="8dp"
+            android:progress="0"
+            android:max="100"
+            android:progressDrawable="@android:drawable/progress_horizontal" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <View
+                android:id="@+id/barTodo"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="18dp"
+                android:background="#FF5252" />
+
+            <View
+                android:id="@+id/barDone"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="18dp"
+                android:background="#00C853" />
+
+            <View
+                android:id="@+id/barHigh"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="18dp"
+                android:background="#FFAB00" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TODO  •  DONE  •  HIGH PRIORITY"
+            android:textSize="11sp"
+            android:textColor="#777777"
+            android:gravity="center"
+            android:layout_marginTop="4dp" />
+    </LinearLayout>
+
+    <!-- SEARCH -->
+    <EditText
+        android:id="@+id/etSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="🔍 Search tasks..."
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"
+        android:textSize="15sp" />
+
+    <!-- TASK INPUT -->
+    <EditText
+        android:id="@+id/inputTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Type a big task or new task..."
+        android:background="#FFFFFF"
+        android:padding="14dp"
+        android:layout_marginTop="10dp"
+        android:textSize="16sp" />
+
+    <!-- PRIORITY + CATEGORY -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp">
+
+        <Spinner
+            android:id="@+id/spinnerPriority"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:entries="@array/priority_array" />
+
+        <Spinner
+            android:id="@+id/spinnerCategory"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:layout_marginStart="8dp"
+            android:entries="@array/category_array" />
+    </LinearLayout>
+
+    <!-- ADD + AI -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <Button
+            android:id="@+id/btnAdd"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="ADD TASK"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6200EE" />
+
+        <Button
+            android:id="@+id/btnAI"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="BREAKDOWN WITH AI"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#00B0FF"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <!-- FILTER + SORT -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp">
+
+        <Spinner
+            android:id="@+id/spinnerFilter"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:entries="@array/filter_array" />
+
+        <Spinner
+            android:id="@+id/spinnerSort"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:layout_marginStart="8dp"
+            android:entries="@array/sort_array" />
+    </LinearLayout>
+
+    <!-- ACTION ROW -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp">
+
+        <Button
+            android:id="@+id/btnSummary"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="SUMMARY"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#111111" />
+
+        <Button
+            android:id="@+id/btnShare"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="SHARE"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#111111"
+            android:layout_marginStart="6dp" />
+
+        <Button
+            android:id="@+id/btnClearDone"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="CLEAR DONE"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#D32F2F"
+            android:layout_marginStart="6dp" />
+
+        <Button
+            android:id="@+id/btnPomodoro"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="🍅 25:00"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#111111"
+            android:layout_marginStart="6dp" />
+    </LinearLayout>
+
+    <!-- TASK LIST - THIS IS THE ONE YOUR JAVA NEEDS -->
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="12dp"
+        android:dividerHeight="8dp"
+        android:background="#F2F3F7" />
+
+</LinearLayout>
